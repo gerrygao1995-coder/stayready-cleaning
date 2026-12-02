@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="160" height="160" role="img" aria-label="StayReady Cleaning">
+  <!-- 门把手挂牌 + 对勾：房间已就绪 -->
+  <path fill="#0F3D3A" fill-rule="evenodd" d="M16 2h8a7 7 0 0 1 7 7v22a7 7 0 0 1-7 7h-8a7 7 0 0 1-7-7V9a7 7 0 0 1 7-7Zm4 4.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8Z"/>
+  <path fill="none" stroke="#F6C445" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M14.2 25.2l4.3 4.3 7.6-9"/>
+</svg>
